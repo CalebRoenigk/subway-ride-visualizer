@@ -1,13 +1,13 @@
 {
-  "cursor": "2026-12-07T14:27:29.000Z",
+  "cursor": "2026-12-08T14:57:26.000Z",
   "recordIdsAtCursor": [
-    "rec9XkSkBHDKBb0cJ"
+    "recNv70zm10NCHpjC"
   ],
-  "lastRunAt": "2026-12-08T00:22:29.046Z",
+  "lastRunAt": "2026-12-08T22:15:06.806Z",
   "lastRun": {
     "mode": "incremental",
-    "fetched": 9,
-    "appended": 8,
+    "fetched": 5,
+    "appended": 4,
     "skippedIncomplete": 0,
     "skippedAlreadySynced": 1
   }
