@@ -3,11 +3,11 @@
   "recordIdsAtCursor": [
     "recxFu1DgAzXZEn4z"
   ],
-  "lastRunAt": "2026-12-14T02:22:02.527Z",
+  "lastRunAt": "2026-12-15T08:22:01.416Z",
   "lastRun": {
     "mode": "incremental",
-    "fetched": 7,
-    "appended": 6,
+    "fetched": 1,
+    "appended": 0,
     "skippedIncomplete": 0,
     "skippedAlreadySynced": 1
   }
